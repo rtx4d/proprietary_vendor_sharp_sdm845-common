@@ -17,6 +17,7 @@ PRODUCT_COPY_FILES += \
     vendor/sharp/sdm845-common/proprietary/odm/etc/audio/acdbdata/SH/workspaceFile.qwsp:$(TARGET_COPY_OUT_ODM)/etc/audio/acdbdata/SH/workspaceFile.qwsp \
     vendor/sharp/sdm845-common/proprietary/odm/etc/audio/mixer_paths_tavil.xml:$(TARGET_COPY_OUT_ODM)/etc/audio/mixer_paths_tavil.xml \
     vendor/sharp/sdm845-common/proprietary/odm/etc/bluetooth/bluetooth_sharp_nv.bin:$(TARGET_COPY_OUT_ODM)/etc/bluetooth/bluetooth_sharp_nv.bin \
+    vendor/sharp/sdm845-common/proprietary/odm/etc/dax-security.xml:$(TARGET_COPY_OUT_ODM)/etc/dax-security.xml \
     vendor/sharp/sdm845-common/proprietary/odm/etc/init/shrmts_usr.rc:$(TARGET_COPY_OUT_ODM)/etc/init/shrmts_usr.rc \
     vendor/sharp/sdm845-common/proprietary/odm/etc/init/vendor.sharp.hardware.shnvm@1.0-service.rc:$(TARGET_COPY_OUT_ODM)/etc/init/vendor.sharp.hardware.shnvm@1.0-service.rc \
     vendor/sharp/sdm845-common/proprietary/odm/etc/init/vendor.sharp.hardware.thermal@1.1-service.rc:$(TARGET_COPY_OUT_ODM)/etc/init/vendor.sharp.hardware.thermal@1.1-service.rc \
@@ -43,6 +44,7 @@ PRODUCT_COPY_FILES += \
     vendor/sharp/sdm845-common/proprietary/odm/etc/wlan/bdwlan_2L5L_2L5H.bin:$(TARGET_COPY_OUT_ODM)/etc/wlan/bdwlan_2L5L_2L5H.bin \
     vendor/sharp/sdm845-common/proprietary/odm/etc/wlan/bdwlan_2L5L_2L5L.bin:$(TARGET_COPY_OUT_ODM)/etc/wlan/bdwlan_2L5L_2L5L.bin \
     vendor/sharp/sdm845-common/proprietary/odm/vendor/firmware/cxd224x_firmware.bin:$(TARGET_COPY_OUT_ODM)/vendor/firmware/cxd224x_firmware.bin \
+    vendor/sharp/sdm845-common/proprietary/product/etc/permissions/com.dolby.daxservice.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/com.dolby.daxservice.xml \
     vendor/sharp/sdm845-common/proprietary/system/etc/permissions/audiosphere.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/audiosphere.xml \
     vendor/sharp/sdm845-common/proprietary/system_ext/etc/dpm/dpm.conf:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/dpm/dpm.conf \
     vendor/sharp/sdm845-common/proprietary/system_ext/etc/init/dpmd.rc:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/init/dpmd.rc \
@@ -104,6 +106,8 @@ PRODUCT_COPY_FILES += \
     vendor/sharp/sdm845-common/proprietary/vendor/etc/configstore/vpp.configstore.xml:$(TARGET_COPY_OUT_VENDOR)/etc/configstore/vpp.configstore.xml \
     vendor/sharp/sdm845-common/proprietary/vendor/etc/data/dsi_config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/data/dsi_config.xml \
     vendor/sharp/sdm845-common/proprietary/vendor/etc/data/netmgr_config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/data/netmgr_config.xml \
+    vendor/sharp/sdm845-common/proprietary/vendor/etc/dax-security.xml:$(TARGET_COPY_OUT_VENDOR)/etc/dax-security.xml \
+    vendor/sharp/sdm845-common/proprietary/vendor/etc/dolby/dax-default.xml:$(TARGET_COPY_OUT_VENDOR)/etc/dolby/dax-default.xml \
     vendor/sharp/sdm845-common/proprietary/vendor/etc/init/android.hardware.biometrics.fingerprint@2.1-service.sharp.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.biometrics.fingerprint@2.1-service.sharp.rc \
     vendor/sharp/sdm845-common/proprietary/vendor/etc/init/android.hardware.bluetooth@1.0-service-qti.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.bluetooth@1.0-service-qti.rc \
     vendor/sharp/sdm845-common/proprietary/vendor/etc/init/android.hardware.drm@1.1-service.wfdhdcp.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.drm@1.1-service.wfdhdcp.rc \
@@ -129,6 +133,7 @@ PRODUCT_COPY_FILES += \
     vendor/sharp/sdm845-common/proprietary/vendor/etc/init/qcrild.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/qcrild.rc \
     vendor/sharp/sdm845-common/proprietary/vendor/etc/init/qseecomd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/qseecomd.rc \
     vendor/sharp/sdm845-common/proprietary/vendor/etc/init/vendor.display.color@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.display.color@1.0-service.rc \
+    vendor/sharp/sdm845-common/proprietary/vendor/etc/init/vendor.dolby.hardware.dms@2.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.dolby.hardware.dms@2.0-service.rc \
     vendor/sharp/sdm845-common/proprietary/vendor/etc/init/vendor.qti.adsprpc-guestos-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.adsprpc-guestos-service.rc \
     vendor/sharp/sdm845-common/proprietary/vendor/etc/init/vendor.qti.esepowermanager@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.esepowermanager@1.0-service.rc \
     vendor/sharp/sdm845-common/proprietary/vendor/etc/init/vendor.qti.hardware.alarm@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.hardware.alarm@1.0-service.rc \
@@ -249,6 +254,7 @@ PRODUCT_PACKAGES += \
     libc2d30_bltlib \
     libcdsp_default_listener \
     libcdsprpc \
+    libdapparamstorage \
     libdiag \
     libdsutils \
     libfastcvdsp_stub \
@@ -295,6 +301,8 @@ PRODUCT_PACKAGES += \
     libvppclient \
     libvpphvx \
     libvpplibrary \
+    libswdap \
+    vendor.dolby.hardware.dms@2.0 \
     vendor.qti.hardware.vpp@1.1 \
     vendor.qti.hardware.vpp@1.2 \
     btaudio_offload_if \
@@ -411,6 +419,7 @@ PRODUCT_PACKAGES += \
     libcpion \
     libdisp-aba \
     libdisplayqos \
+    libdlbdsservice \
     libdpmqmihal \
     libdrmfs \
     libdrmtime \
@@ -481,6 +490,7 @@ PRODUCT_PACKAGES += \
     vendor.display.color@1.4 \
     vendor.display.color@1.5 \
     vendor.display.postproc@1.0 \
+    vendor.dolby.hardware.dms@2.0-impl \
     vendor.qti.data.factory@2.0 \
     vendor.qti.esepowermanager@1.0 \
     vendor.qti.hardware.alarm@1.0 \
@@ -606,8 +616,10 @@ PRODUCT_PACKAGES += \
     CneApp \
     IWlanService \
     TimeService \
+    DolbySound \
     HotwordEnrollmentOKGoogleWCD9340 \
     HotwordEnrollmentXGoogleWCD9340 \
+    daxService \
     PowerOffAlarm \
     QtiTelephonyService \
     WfdService \
@@ -637,6 +649,7 @@ PRODUCT_PACKAGES += \
     android.hardware.nfc@1.2-service.cxd224x \
     qcrild \
     vendor.display.color@1.0-service \
+    vendor.dolby.hardware.dms@2.0-service \
     vendor.qti.esepowermanager@1.0-service \
     vendor.qti.hardware.alarm@1.0-service \
     vendor.qti.hardware.capabilityconfigstore@1.0-service \
