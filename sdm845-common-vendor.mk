@@ -15,7 +15,6 @@ PRODUCT_COPY_FILES += \
     vendor/sharp/sdm845-common/proprietary/odm/etc/audio/acdbdata/SH/Headset_cal.acdb:$(TARGET_COPY_OUT_ODM)/etc/audio/acdbdata/SH/Headset_cal.acdb \
     vendor/sharp/sdm845-common/proprietary/odm/etc/audio/acdbdata/SH/Speaker_cal.acdb:$(TARGET_COPY_OUT_ODM)/etc/audio/acdbdata/SH/Speaker_cal.acdb \
     vendor/sharp/sdm845-common/proprietary/odm/etc/audio/acdbdata/SH/workspaceFile.qwsp:$(TARGET_COPY_OUT_ODM)/etc/audio/acdbdata/SH/workspaceFile.qwsp \
-    vendor/sharp/sdm845-common/proprietary/odm/etc/audio/mixer_paths_tavil.xml:$(TARGET_COPY_OUT_ODM)/etc/audio/mixer_paths_tavil.xml \
     vendor/sharp/sdm845-common/proprietary/odm/etc/bluetooth/bluetooth_sharp_nv.bin:$(TARGET_COPY_OUT_ODM)/etc/bluetooth/bluetooth_sharp_nv.bin \
     vendor/sharp/sdm845-common/proprietary/odm/etc/dax-security.xml:$(TARGET_COPY_OUT_ODM)/etc/dax-security.xml \
     vendor/sharp/sdm845-common/proprietary/odm/etc/init/shrmts_usr.rc:$(TARGET_COPY_OUT_ODM)/etc/init/shrmts_usr.rc \
@@ -306,13 +305,10 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.vpp@1.1 \
     vendor.qti.hardware.vpp@1.2 \
     btaudio_offload_if \
-    audio.primary.sdm845 \
-    sound_trigger.primary.sdm845 \
     vendor.qti.hardware.bluetooth_audio@2.0-impl \
     libFileMux_proprietary \
     libOmxVideoDSMode \
     libOmxVpp \
-    liba2dpoffload \
     libacdb-fts \
     libacdbloader \
     libacdbrtac \
@@ -320,23 +316,16 @@ PRODUCT_PACKAGES += \
     libadm \
     libadpcmdec \
     libaudcal \
-    libaudio_log_utils \
     libaudioalsa \
     libaudioparsers \
-    libbatterylistener \
     libbluetooth_audio_session_qti \
     libcapiv2svacnn \
     libcapiv2vop \
-    libcomprcapture \
-    libexthwplugin \
     libfastcrc \
     libgcs-calwrapper \
     libgcs-ipc \
     libgcs-osal \
     libgcs \
-    libhdmiedid \
-    libhdmipassthru \
-    libhfp \
     liblistenjni \
     liblistensoundmodel2 \
     libmmosal_vendor \
@@ -345,8 +334,6 @@ PRODUCT_PACKAGES += \
     libmulawdec \
     libqtigef \
     libsmwrapper \
-    libsndmonitor \
-    libspkrprot \
     libwfdcodecv4l2_proprietary \
     libwfdcommonutils_proprietary \
     libwfdconfigutils_proprietary \
